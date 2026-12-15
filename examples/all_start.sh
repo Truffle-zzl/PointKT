@@ -1,0 +1,5 @@
+WANDB_API_KEY=1c86d0b3e6de40fb36dd19a1a09346e9842dbac4 wandb sweep all_wandbs/bridge2algebra2006_pointkt_qid_bd06_0.yaml -p pointk-500-all-bridge2algebra2006
+WANDB_API_KEY=1c86d0b3e6de40fb36dd19a1a09346e9842dbac4 wandb sweep all_wandbs/bridge2algebra2006_pointkt_qid_bd06_1.yaml -p pointk-500-all-bridge2algebra2006
+WANDB_API_KEY=1c86d0b3e6de40fb36dd19a1a09346e9842dbac4 wandb sweep all_wandbs/bridge2algebra2006_pointkt_qid_bd06_2.yaml -p pointk-500-all-bridge2algebra2006
+WANDB_API_KEY=1c86d0b3e6de40fb36dd19a1a09346e9842dbac4 wandb sweep all_wandbs/bridge2algebra2006_pointkt_qid_bd06_3.yaml -p pointk-500-all-bridge2algebra2006
+WANDB_API_KEY=1c86d0b3e6de40fb36dd19a1a09346e9842dbac4 wandb sweep all_wandbs/bridge2algebra2006_pointkt_qid_bd06_4.yaml -p pointk-500-all-bridge2algebra2006
